@@ -1,6 +1,6 @@
 cask "burnrate" do
-  version "1.0.15"
-  sha256 "35c75ac6584819c2935772319d9ed983563e5501a3f13c3de4b8e27a9125b4b9"
+  version "1.0.16"
+  sha256 "e30d7098ecb96f0fd4caaba9b87b85444f55ff47fa107e9a8a74654be1385dbe"
 
   url "https://github.com/kittayawat-aong/Burnrate/releases/download/v#{version}/Burnrate.zip"
   name "Burnrate"
